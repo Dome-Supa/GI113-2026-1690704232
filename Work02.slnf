@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "..\\Lab02.slnx",
+    "projects": [
+      "Lab02\\Lab02.csproj"
+    ]
+  }
+}
