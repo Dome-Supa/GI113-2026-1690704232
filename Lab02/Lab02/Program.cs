@@ -43,10 +43,10 @@ namespace Lab02
 
             Console.WriteLine("=====Fantasy World =====");
             //ชื่อตัวละคร
-            string VexName = "Yasuo";
-            string KorrName = "Gimli";
-            string LyraName = "Legolas";
-            string orcName = "Thrall";
+            string VexName = "Dax";
+            string KorrName = "Vane";
+            string LyraName = "Tor";
+            string ZynName = "Nox";
             // ระดับของตัวละคร
             char humanRank = 'A';
             char dwarfRank = 'B';
