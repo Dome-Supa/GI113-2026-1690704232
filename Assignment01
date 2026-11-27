@@ -1,0 +1,53 @@
+/*
+ * Student ID : 1690704232
+ * Name       : Dome
+ * Section    : 129D
+ * No.        : 15
+ */
+
+using System;
+
+namespace Assignment01
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            const string GameTitle = "Minecraft";
+
+            var itemName = "Diamond Sword";
+            var rarityRank = 'S';
+
+            int attackDamage = 7;
+            float attackSpeed = 1.6f;
+            double durability = 87.6;
+            bool isEnchanted = true;
+
+            var itemCategory = "Weapon";
+
+            // Implicit conversion: int to double without a cast.
+            double attackDamageAsDouble = attackDamage;
+
+            // Convert the same decimal value in two different ways.
+            int durabilityByCast = (int)durability;
+            int durabilityByConvert = Convert.ToInt32(durability);
+
+            Console.WriteLine("==============================================");
+            Console.WriteLine($"             {GameTitle} ITEM CARD");
+            Console.WriteLine("==============================================");
+            Console.WriteLine($" Item       : {itemName}");
+            Console.WriteLine($" Category   : {itemCategory}");
+            Console.WriteLine($" Rarity     : {rarityRank}");
+            Console.WriteLine("----------------------------------------------");
+            Console.WriteLine($" Attack     : {attackDamage} damage");
+            Console.WriteLine($" Speed      : {attackSpeed:F1}");
+            Console.WriteLine($" Durability : {durability:F1}%");
+            Console.WriteLine($" Enchanted  : {isEnchanted}");
+            Console.WriteLine("----------------------------------------------");
+            Console.WriteLine($" Attack as double (implicit) : {attackDamageAsDouble}");
+            Console.WriteLine($" Durability cast             : {durabilityByCast}");
+            Console.WriteLine($" Durability Convert          : {durabilityByConvert}");
+            Console.WriteLine("==============================================");
+        }
+    }
+}
